@@ -7,3 +7,15 @@
     <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
 </div>
 
+<!-- 計算処理画面 -->
+<form method="post" asp-action="Calculate">
+    <input type="number" name="a" required />
+    +
+    <input type="number" name="b" required />
+    <button type="submit">計算</button>
+</form>
+
+@if (ViewBag.Result != null)
+{
+    <p>結果：@ViewBag.Result</p>
+}

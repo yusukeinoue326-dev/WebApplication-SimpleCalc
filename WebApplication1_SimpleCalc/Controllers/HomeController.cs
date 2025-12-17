@@ -30,3 +30,10 @@ public class HomeController : Controller
     }
 }
 
+// 画面上での計算処理
+[HttpPost]
+public IActionResult Calculate(int a, int b)
+{
+    ViewBag.Result = a + b;
+    return View("Index");
+}
