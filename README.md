@@ -1,2 +1,2 @@
-# WebApplication-SimpleCalc
-Test for Web Application. WebApplication1
+# WebApplication1_SimpleCalc
+Test for Web Application. WebApplication1.
